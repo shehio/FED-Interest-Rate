@@ -1,0 +1,6 @@
+jupyter
+matplotlib
+pandas
+scikit-learn
+# statsmodels.tsa.arima_model.ARIMA (used in the notebook) was removed in statsmodels 0.13
+statsmodels<0.13
