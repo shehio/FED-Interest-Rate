@@ -25,7 +25,7 @@ Quarterly data is checked into [`data/`](data/) as CSVs (training and test split
 | `PCED` | Personal Consumption Expenditures deflator |
 | `FedFundsRate` | Effective federal funds rate (%) — regression target |
 | `RateChange` | Quarter-over-quarter change in the rate |
-| `RateChangeInd` | 1 if the rate went up, 0 otherwise — classification target |
+| `RateChangeInd` | 1 if the rate went up, 0 otherwise, blank for the first quarter — classification target |
 
 ## Setup
 
@@ -38,4 +38,4 @@ jupyter notebook code/model_interest_rate.ipynb
 
 The notebook reads the CSVs via relative paths (`../data/...`), so it expects to run from the `code/` directory — Jupyter does this automatically when you open the notebook as above.
 
-Note: the ARIMA cell uses `statsmodels.tsa.arima_model.ARIMA`, which was removed in statsmodels 0.13 — hence the version pin in `requirements.txt`.
+The saved outputs of the first 13 cells date from 2018. Comments in the notebook say where the code has changed since.
