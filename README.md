@@ -11,6 +11,7 @@ The analysis lives in a single notebook, [`code/model_interest_rate.ipynb`](code
 3. **Tree ensembles** — random forest and gradient boosting regressors (scikit-learn) to compare feature importances against the OLS findings.
 4. **Logistic regression** on `RateChangeInd` to classify whether the rate moves up or down.
 5. **Time-series modeling** — Augmented Dickey-Fuller test for stationarity, autocorrelation plot, and a univariate ARIMA(5, 1, 0) fit with residual diagnostics.
+6. **Correcting the regression** — refitting with an intercept, testing every series for stationarity, refitting on first differences, and scoring the result on the held-out test split. The headline R-squared of 0.942 turns out to be a spurious regression on trending index levels; once the series are stationary nothing generalises out of sample.
 
 ## Data
 
